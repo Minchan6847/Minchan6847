@@ -17,7 +17,7 @@
 | Project | What I did | Links |
 |---|---|---|
 | **RISC-V Systolic SoC** 🚧 | Lightweight RISC-V SoC with an INT8 systolic array accelerator and a double-buffered scratchpad with DMA | [Repo](https://github.com/Minchan6847/riscv-systolic-soc) (private) |
-| **8-bit CISC Processor** | RTL to GDSII at 714 MHz in SAED 32nm. Analyzed the supplied RTL, then ran synthesis, P&R and sign-off. Built a Python orchestrator that runs the 25-stage flow and judges each stage; the full flow runs in 8 min 44 s. | [Details](https://minchan6847.github.io/#cisc) · [Repo](https://github.com/Minchan6847/KDT_CISC) |
+| **8-bit CISC Processor** | RTL to GDSII at 714 MHz in SAED 32nm. Analyzed the supplied RTL, then ran synthesis, P&R and sign-off. Built a Python orchestrator that runs the 25-stage flow and judges each stage; the full flow runs in 8 min 44 s. | [Details](https://minchan6847.github.io/#cisc) · [Repo](https://github.com/Minchan6847/KDT_CISC) · [Orchestrator](https://github.com/Minchan6847/eda-flow-orchestrator) |
 | **ORCA SoC** | Multi-voltage P&R of a 32-bit RISC SoC: about 51,000 cells, 40 SRAM macros, UPF dual rail and six MCMM scenarios. Gate-level verification with a UVM testbench. | [Details](https://minchan6847.github.io/#orca) · [Repo](https://github.com/Minchan6847/KDT_ORCA) |
 | **Digital IP Set** | Five-stage pipelined MIPS CPU, write-back cache, DDR4-style controller, FIFOs, APB, CRC and Hamming blocks | [Details](https://minchan6847.github.io/#digital-ip) · [Repo](https://github.com/Minchan6847/SAM_Digital_Circuit_Design) |
 
